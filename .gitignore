@@ -1,0 +1,9 @@
+venv/
+X_test.npy
+__pycache__/
+X_train.npy
+y_test.npy
+y_train.npy
+scaler.save
+AirQualityUCI.csv
+lstm_model.pt
